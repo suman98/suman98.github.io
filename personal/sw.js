@@ -12,7 +12,7 @@
  * pages keep their own encrypted copies (src/lib/personal/offline.ts).
  */
 
-const VERSION = "4d8e83bf11b0650f";
+const VERSION = "addae275dc7f99fd";
 /** @type {string[]} */
 const FILES = [
   "/_next/static/chunks/1535-85aadf54f951a7d4.js",
@@ -49,13 +49,13 @@ const FILES = [
   "/_next/static/chunks/ee560e2c-8b73f4d376786938.js",
   "/_next/static/chunks/main-app-96b8db2fed25f00d.js",
   "/_next/static/chunks/polyfills-42372ed130431b0a.js",
-  "/_next/static/chunks/webpack-e1853c2fec037772.js",
-  "/_next/static/css/02f9c7af45502e36.css",
+  "/_next/static/chunks/webpack-0c27a34c79b1fc54.js",
   "/_next/static/css/05be5560a0b606f9.css",
   "/_next/static/css/0cb400f4883da56f.css",
   "/_next/static/css/6ce570422f08f847.css",
   "/_next/static/css/a39bc05fe2213123.css",
   "/_next/static/css/ad763117bbf9e389.css",
+  "/_next/static/css/b7f03fcbfd380e07.css",
   "/_next/static/css/c10fa4d8e9c28408.css",
   "/_next/static/media/22a5144ee8d83bca-s.p.woff2",
   "/_next/static/media/36966cca54120369-s.p.woff2",
