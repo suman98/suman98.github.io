@@ -12,14 +12,15 @@
  * pages keep their own encrypted copies (src/lib/personal/offline.ts).
  */
 
-const VERSION = "1e47e537c2f261e1";
+const VERSION = "1ed333843cfe455f";
 /** @type {string[]} */
 const FILES = [
-  "/_next/static/chunks/1535-177cb4873cb9a7f9.js",
+  "/_next/static/chunks/1535-98d09c4e65f59633.js",
   "/_next/static/chunks/2452-b99d0ec3235f5454.js",
   "/_next/static/chunks/2995-77ef95490ab4a77b.js",
   "/_next/static/chunks/3288-11c5bde27491fa81.js",
   "/_next/static/chunks/3366-d3f81a2cd3297447.js",
+  "/_next/static/chunks/4424-1979f7b44c378bf8.js",
   "/_next/static/chunks/4542-adc41e08538f25b4.js",
   "/_next/static/chunks/4558-5fe38a4c9400671e.js",
   "/_next/static/chunks/4603-092dc33ca6d1b330.js",
@@ -34,14 +35,14 @@ const FILES = [
   "/_next/static/chunks/app/layout-752f9f3cc3018d8c.js",
   "/_next/static/chunks/app/personal/(dashboard)/advice/page-f569d5511f6b7273.js",
   "/_next/static/chunks/app/personal/(dashboard)/blog/page-4a2c8aec13fa3e4e.js",
-  "/_next/static/chunks/app/personal/(dashboard)/details/page-6b1357d4edd49560.js",
+  "/_next/static/chunks/app/personal/(dashboard)/details/page-89b01199584173a0.js",
   "/_next/static/chunks/app/personal/(dashboard)/documents/page-f225ac40e1f601d3.js",
   "/_next/static/chunks/app/personal/(dashboard)/goals/page-a85fa84c91676cae.js",
   "/_next/static/chunks/app/personal/(dashboard)/layout-64d9dc27801fc5b7.js",
   "/_next/static/chunks/app/personal/(dashboard)/messages/page-d2c8757c694e71c8.js",
   "/_next/static/chunks/app/personal/(dashboard)/page-80e5efd1859a4f4b.js",
   "/_next/static/chunks/app/personal/(dashboard)/profile/page-6f1bbb649f089430.js",
-  "/_next/static/chunks/app/personal/(dashboard)/vault/page-ac74188c66761f25.js",
+  "/_next/static/chunks/app/personal/(dashboard)/vault/page-ece9c9b12f37be8a.js",
   "/_next/static/chunks/app/personal/layout-60534b8f78dad03d.js",
   "/_next/static/chunks/app/personal/login/page-f172ec84c7bb179c.js",
   "/_next/static/chunks/app/personal/phone-upload/page-767b78e7424e0257.js",
@@ -52,8 +53,8 @@ const FILES = [
   "/_next/static/css/05be5560a0b606f9.css",
   "/_next/static/css/0cb400f4883da56f.css",
   "/_next/static/css/104ff157ad7140bf.css",
+  "/_next/static/css/61ec58e79e2542fa.css",
   "/_next/static/css/6499989c1644a854.css",
-  "/_next/static/css/81df99326133a072.css",
   "/_next/static/media/22a5144ee8d83bca-s.p.woff2",
   "/_next/static/media/36966cca54120369-s.p.woff2",
   "/_next/static/media/7d4881bb7e1bf84d-s.p.woff2",
