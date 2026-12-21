@@ -12,14 +12,14 @@
  * pages keep their own encrypted copies (src/lib/personal/offline.ts).
  */
 
-const VERSION = "58b27fa77811d075";
+const VERSION = "4d8e83bf11b0650f";
 /** @type {string[]} */
 const FILES = [
   "/_next/static/chunks/1535-85aadf54f951a7d4.js",
   "/_next/static/chunks/2995-d5769f14a51c24b7.js",
   "/_next/static/chunks/3288-11c5bde27491fa81.js",
   "/_next/static/chunks/3366-d3f81a2cd3297447.js",
-  "/_next/static/chunks/4542-adc41e08538f25b4.js",
+  "/_next/static/chunks/4542-eb3c502ef64b913a.js",
   "/_next/static/chunks/4558-5fe38a4c9400671e.js",
   "/_next/static/chunks/4603-36f6b14de4f6dc10.js",
   "/_next/static/chunks/4692-275cc40df5c13267.js",
@@ -30,7 +30,7 @@ const FILES = [
   "/_next/static/chunks/6116-196a85f230fa98a8.js",
   "/_next/static/chunks/6712-4e36a6c88d74e59b.js",
   "/_next/static/chunks/6846-7e7872ac489ae936.js",
-  "/_next/static/chunks/7611-f3eea1d033dbd139.js",
+  "/_next/static/chunks/7611-79f18661d2ac679e.js",
   "/_next/static/chunks/9301-9199ecefe329d807.js",
   "/_next/static/chunks/app/layout-752f9f3cc3018d8c.js",
   "/_next/static/chunks/app/personal/(dashboard)/advice/page-6508a4989da3d39f.js",
@@ -41,22 +41,22 @@ const FILES = [
   "/_next/static/chunks/app/personal/(dashboard)/layout-796547b81c1f0e0a.js",
   "/_next/static/chunks/app/personal/(dashboard)/messages/page-af6ceaa042ca19ca.js",
   "/_next/static/chunks/app/personal/(dashboard)/page-457fc11f899cf6ba.js",
-  "/_next/static/chunks/app/personal/(dashboard)/profile/page-5942981d396a9bd7.js",
+  "/_next/static/chunks/app/personal/(dashboard)/profile/page-185a792467b20c80.js",
   "/_next/static/chunks/app/personal/(dashboard)/vault/page-5b823af0a1d85818.js",
   "/_next/static/chunks/app/personal/layout-c0c2f4e8ab56e0c3.js",
   "/_next/static/chunks/app/personal/login/page-61779f0f5c636849.js",
   "/_next/static/chunks/app/personal/phone-upload/page-6a1c44ac8fe743e8.js",
-  "/_next/static/chunks/ee560e2c-cac7e62480dc7f26.js",
+  "/_next/static/chunks/ee560e2c-8b73f4d376786938.js",
   "/_next/static/chunks/main-app-96b8db2fed25f00d.js",
   "/_next/static/chunks/polyfills-42372ed130431b0a.js",
-  "/_next/static/chunks/webpack-0c27a34c79b1fc54.js",
+  "/_next/static/chunks/webpack-e1853c2fec037772.js",
+  "/_next/static/css/02f9c7af45502e36.css",
   "/_next/static/css/05be5560a0b606f9.css",
   "/_next/static/css/0cb400f4883da56f.css",
-  "/_next/static/css/3af9cd9847eaa3e8.css",
+  "/_next/static/css/6ce570422f08f847.css",
   "/_next/static/css/a39bc05fe2213123.css",
   "/_next/static/css/ad763117bbf9e389.css",
   "/_next/static/css/c10fa4d8e9c28408.css",
-  "/_next/static/css/de3b1ad641572a86.css",
   "/_next/static/media/22a5144ee8d83bca-s.p.woff2",
   "/_next/static/media/36966cca54120369-s.p.woff2",
   "/_next/static/media/7d4881bb7e1bf84d-s.p.woff2",
