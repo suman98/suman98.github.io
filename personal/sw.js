@@ -12,7 +12,7 @@
  * pages keep their own encrypted copies (src/lib/personal/offline.ts).
  */
 
-const VERSION = "80b77ea3ba27d3be";
+const VERSION = "b5d1e364dc015013";
 /** @type {string[]} */
 const FILES = [
   "/_next/static/chunks/1197-53bc476aa5849b72.js",
@@ -28,7 +28,7 @@ const FILES = [
   "/_next/static/chunks/4bd1b696-cc729d47eba2cee4.js",
   "/_next/static/chunks/5964-4aa5f75ecaa627af.js",
   "/_next/static/chunks/59650de3-56eac9f5babdd0b0.js",
-  "/_next/static/chunks/6116-196a85f230fa98a8.js",
+  "/_next/static/chunks/6116-46cb9d34a2872647.js",
   "/_next/static/chunks/6846-7e7872ac489ae936.js",
   "/_next/static/chunks/7316-a518415757772c2d.js",
   "/_next/static/chunks/7611-e75eaff75e5fe74c.js",
@@ -38,7 +38,7 @@ const FILES = [
   "/_next/static/chunks/app/personal/(dashboard)/advice/page-7278a32dc035e51a.js",
   "/_next/static/chunks/app/personal/(dashboard)/blog/page-4fc4967a3b78adca.js",
   "/_next/static/chunks/app/personal/(dashboard)/details/page-6e62a5f73dfee6f2.js",
-  "/_next/static/chunks/app/personal/(dashboard)/documents/page-60bd1a3762eea28d.js",
+  "/_next/static/chunks/app/personal/(dashboard)/documents/page-9172c99b8ea9764a.js",
   "/_next/static/chunks/app/personal/(dashboard)/goals/page-bc4f6a3aac4b3649.js",
   "/_next/static/chunks/app/personal/(dashboard)/layout-c3468dbd96e77681.js",
   "/_next/static/chunks/app/personal/(dashboard)/messages/page-8b5ff2db7ab1321f.js",
@@ -52,16 +52,16 @@ const FILES = [
   "/_next/static/chunks/ee560e2c-2acd05ebb9910aad.js",
   "/_next/static/chunks/main-app-96b8db2fed25f00d.js",
   "/_next/static/chunks/polyfills-42372ed130431b0a.js",
-  "/_next/static/chunks/webpack-17939b1bf515bddd.js",
+  "/_next/static/chunks/webpack-78ad203b663a7ae7.js",
   "/_next/static/css/05be5560a0b606f9.css",
   "/_next/static/css/0cb400f4883da56f.css",
+  "/_next/static/css/1e5d7b8ad6a77d96.css",
   "/_next/static/css/52e8f9b8205bee52.css",
   "/_next/static/css/6ce570422f08f847.css",
-  "/_next/static/css/73ac3c856d4700bc.css",
   "/_next/static/css/a39bc05fe2213123.css",
-  "/_next/static/css/ad763117bbf9e389.css",
   "/_next/static/css/c10fa4d8e9c28408.css",
   "/_next/static/css/f3813cd8583d9963.css",
+  "/_next/static/css/f6496713cd994c9a.css",
   "/_next/static/media/22a5144ee8d83bca-s.p.woff2",
   "/_next/static/media/36966cca54120369-s.p.woff2",
   "/_next/static/media/7d4881bb7e1bf84d-s.p.woff2",
