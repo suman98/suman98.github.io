@@ -12,7 +12,7 @@
  * pages keep their own encrypted copies (src/lib/personal/offline.ts).
  */
 
-const VERSION = "764c86a0b3e4c542";
+const VERSION = "0e9111109fd0e8ae";
 /** @type {string[]} */
 const FILES = [
   "/_next/static/chunks/1197-16f895e9d2dfa61f.js",
@@ -20,7 +20,7 @@ const FILES = [
   "/_next/static/chunks/2995-d5769f14a51c24b7.js",
   "/_next/static/chunks/3288-11c5bde27491fa81.js",
   "/_next/static/chunks/3366-d3f81a2cd3297447.js",
-  "/_next/static/chunks/4542-4dbe6cbd207d92a3.js",
+  "/_next/static/chunks/4542-cf5172839ef51c5e.js",
   "/_next/static/chunks/4558-5fe38a4c9400671e.js",
   "/_next/static/chunks/4603-cb0bd3d85e89a389.js",
   "/_next/static/chunks/4692-275cc40df5c13267.js",
@@ -31,7 +31,7 @@ const FILES = [
   "/_next/static/chunks/6116-46cb9d34a2872647.js",
   "/_next/static/chunks/6846-7e7872ac489ae936.js",
   "/_next/static/chunks/7316-a518415757772c2d.js",
-  "/_next/static/chunks/7611-e75eaff75e5fe74c.js",
+  "/_next/static/chunks/7611-1c45a5fd074f638c.js",
   "/_next/static/chunks/8339-9ec7fc70526f7d9f.js",
   "/_next/static/chunks/9301-9199ecefe329d807.js",
   "/_next/static/chunks/app/layout-752f9f3cc3018d8c.js",
@@ -52,16 +52,16 @@ const FILES = [
   "/_next/static/chunks/ee560e2c-2acd05ebb9910aad.js",
   "/_next/static/chunks/main-app-96b8db2fed25f00d.js",
   "/_next/static/chunks/polyfills-42372ed130431b0a.js",
-  "/_next/static/chunks/webpack-4ee07c4dbe840755.js",
+  "/_next/static/chunks/webpack-41a76f6b30c7251c.js",
   "/_next/static/css/05be5560a0b606f9.css",
   "/_next/static/css/0cb400f4883da56f.css",
   "/_next/static/css/1e5d7b8ad6a77d96.css",
   "/_next/static/css/52e8f9b8205bee52.css",
   "/_next/static/css/6ce570422f08f847.css",
-  "/_next/static/css/70377f9e814e2eb4.css",
   "/_next/static/css/a39bc05fe2213123.css",
   "/_next/static/css/b1b21f8a178e05aa.css",
   "/_next/static/css/c10fa4d8e9c28408.css",
+  "/_next/static/css/ca44213e89740ac4.css",
   "/_next/static/css/f3813cd8583d9963.css",
   "/_next/static/media/22a5144ee8d83bca-s.p.woff2",
   "/_next/static/media/36966cca54120369-s.p.woff2",
